@@ -5,7 +5,7 @@ An interactive financial performance dashboard built using Microsoft Power BI De
 ## Dashboard Preview
 
 <!-- Upload your screenshot to the repository and replace the filename below if needed. -->
-![Financial Performance Dashboard](dashboard-preview.png)
+![Financial Performance Dashboard](powerbi.png)
 
 ## Features
 
